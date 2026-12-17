@@ -182,7 +182,7 @@ const allResources = [
     { id: 309, category: "語言學習", title: "探索 NHK World Japan (華語版)", desc: "【多語】由日本NHK提供，內容包羅萬象的影片及節目單元。", link: "https://www3.nhk.or.jp/nhkworld/zt/" },
 
     // --- 影音資源 ---
-    { id: 401, category: "影音資源", title: "iVideo影音串流隨選服務", desc: "【限校內使用】專為館藏打造的教育OTT平台，整合公視與線上課程，支援跨載具隨選視訊，更可由機構自主管理優質影音。", link: "http://libivideo.hsc.edu.tw/" },
+   <!-- { id: 401, category: "影音資源", title: "iVideo影音串流隨選服務", desc: "【限校內使用】專為館藏打造的教育OTT平台，整合公視與線上課程，支援跨載具隨選視訊，更可由機構自主管理優質影音。", link: "http://libivideo.hsc.edu.tw/" },-->
     { id: 402, category: "影音資源", title: "KMOVIE雲端公播電影網", desc: "專為校園打造的合法線上串流平台，匯集多元主題電影，支援跨裝置隨選隨看，是師生影音教學與休閒的最佳選擇。", link: "https://hsc.idm.oclc.org/login?url=https://kmovie.twedu.com.tw/" },
     { id: 403, category: "影音資源", title: "教室電影院公播大平台", desc: "文教界愛用的線上公播平台，精選數百部兼具教育與娛樂的影展好片，涵蓋多元議題並附學習單，教學首選。", link: "https://hsc.idm.oclc.org/login?url=https://hsc-app-visionmedia-com-tw.hsc.idm.oclc.org" },
     { id: 404, category: "影音資源", title: "哈佛商業評論全球繁體中文版影音知識庫", desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>收錄數百段國際頂尖商管大師的精彩訪談影音，配備繁體中文字幕，助師生與全球前沿的管理策略無縫接軌。", link: "https://hsc.idm.oclc.org/login?url=https://hbr.infolinker.com.tw/index_video.php" },
