@@ -164,9 +164,6 @@ const allResources = [
 
     // --- 語言學習資源 ---
     { id: 301, category: "語言學習", title: "FUNDAY英語學院線上平台", desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>【英文】<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>採用CEFR國際標準分級，工作日天天更新時事與商用教材，搭配逐句影音講解與多益擬真測驗，全方位鍛鍊聽讀力。", link: "https://hsc.idm.oclc.org/login?url=https://hunteq.com/sso/funday_taebdc" },
-    <!-- { id: 302, category: "語言學習", title: "空中英語教室影音典藏 - 空英頻道", desc: "【英文】整合經典英語雜誌教材，提供每日互動教學影音與廣播講解，支援逐句朗讀與文法解析，為校園增進聽說讀寫首選。", link: "https://hsc.idm.oclc.org/login?url=https://tccs5.webenglish.tv/" },-->
-    <!-- { id: 303, category: "語言學習", title: "空中英語教室 - 彭蒙惠英語職場頻道", desc: "【英文】收錄35個與職場工作有關的學習課程。", link: "https://hsc.idm.oclc.org/login?url=https://tccs5.webenglish.tv/" },-->
-    <!--{ id: 304, category: "語言學習", title: "LiveABC 英日語 AI 互動學習資料庫", desc: "【英/日】整合優質英日語多媒體教材，結合AI語音辨識技術，提供即時口說修正、情境對話與檢定模擬，全方位打造互動環境。", link: "https://hsc.idm.oclc.org/login?url=https://library.liveabc.com/" },-->
     { id: 305, category: "語言學習", title: "NHK WORLD-JAPAN (日本國際傳媒)", desc: "【日文】提供各種日語學習相關的教學電視與廣播節目直播。", link: "https://www3.nhk.or.jp/nhkworld/" },
     { id: 306, category: "語言學習", title: "Live & Programs (NHK電視廣播)", desc: "【日文】提供NHK新聞、生活、文化藝術等主題的線上電視與廣播節目直播。", link: "https://www3.nhk.or.jp/nhkworld/en/live/" },
     { id: 307, category: "語言學習", title: "Learn Japanese (NHK日語學習)", desc: "【日文】專為日語學習者設計的教學節目。", link: "https://www3.nhk.or.jp/nhkworld/en/learnjapanese/" },
@@ -179,7 +176,6 @@ const allResources = [
     { id: 403, category: "影音資源", title: "教室電影院公播大平台", desc: "文教界愛用的線上公播平台，精選數百部兼具教育與娛樂的影展好片，涵蓋多元議題並附學習單，教學首選。", link: "https://hsc.idm.oclc.org/login?url=https://hsc-app-visionmedia-com-tw.hsc.idm.oclc.org" },
     { id: 404, category: "影音資源", title: "哈佛商業評論全球繁體中文版影音知識庫", desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>收錄數百段國際頂尖商管大師的精彩訪談影音，配備繁體中文字幕，助師生與全球前沿的管理策略無縫接軌。", link: "https://hsc.idm.oclc.org/login?url=https://hbr.infolinker.com.tw/index_video.php" },
     { id: 405, category: "影音資源", title: "BBC 文化教學影音網", desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>引進英國BBC頂級紀錄片，涵蓋科學、商管、歷史文化等多元領域，以嚴謹考證與高畫質影音豐富通識教學。", link: "https://hsc.idm.oclc.org/login?url=https://harvest-video.com/user.do?command=checkIP" },
-   <!-- { id: 406, category: "影音資源", title: "經理人管理知識庫", desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>收錄歷年管理精華，將艱澀理論轉化為圖解與實務案例，涵蓋領導行銷與職場技能，是接軌產業的最佳指南。", link: "https://hsc.idm.oclc.org/login?url=https://elib.infolinker.com.tw/mschool/login_mschool.php" },-->
     { id: 407, category: "影音資源", title: "國家圖書館數位影音服務系統", desc: "國家級數位典藏平台，完整收錄本土學術講座、作家專訪與珍貴文史影音，免費提供大眾無距離的研究與學習。", link: "https://dava.ncl.edu.tw/" },
     { id: 408, category: "影音資源", title: "Scholastic (美國學樂集團YouTube頻道)", desc: "【西文】全球最大童書出版商的官方頻道，匯集經典繪本預告、作家專訪與趣味教學影音，是親師啟發兒童閱讀的最佳資源。", link: "https://www.youtube.com/user/TheScholasticChannel/videos" },
     { id: 409, category: "影音資源", title: "Puffin Storytime (英國海鸚說故事時間)", desc: "【西文】英國頂尖童書 brand 推出的影音單元，由名人與作家生動演繹經典繪本，搭配趣味動畫，是培養英文聽力的絕佳媒介。", link: "https://www.youtube.com/user/puffinbooks1/videos" },
