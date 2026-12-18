@@ -85,14 +85,14 @@ const allResources = [
         link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/nahp?accountid=11513",
         manual: "https://drive.google.com/file/d/1avMhGFaemPaWW-KGAsp094fmGDTQWlQi/view"
     },
-    { 
+   <!-- { 
         id: 27, 
         category: "電子資料庫", 
         title: "ProQuest One Applied & Life Science", 
         desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>本資料庫涵蓋農業、生物、環境及食品科學，收錄全球權威學術期刊、技術報告與行業評論。透過多元文獻整合，為生命科學研究與產業實務應用提供全面且精確的資訊支援。", 
         link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/pq1appliedlifesciences?accountid=11513",
         manual: "https://drive.google.com/file/d/1m-WW7yCh6jw-r6IhKt_h95Cts1_bWW5i/view?usp=sharing"
-    },
+    },-->
     { id: 28, category: "電子資料庫", title: "ProQuest Political Science Database", desc: "本資料庫收錄政治學、國際關係及公共政策等核心文獻。匯集數百種全文學術期刊、評論與工作論文，為全球政治趨勢分析、法律研究與社會科學探討提供權威支援。", link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/politicalscience?accountid=11513" },
     { id: 29, category: "電子資料庫", title: "ProQuest Publicly Available Content Database", desc: "本資料庫匯集全球經同行評審的公開取閱（OA）資源，涵蓋學術期刊、預印本及學位論文。協助研究者一站式檢索高品質免費文獻，全面提升學術資訊的可及性。", link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/publiccontent?accountid=11513" },
     { id: 30, category: "電子資料庫", title: "ProQuest Schillers Werke", desc: "本資料庫以權威《國家版》為基礎，完整收錄席勒的戲劇、詩歌及哲學著作。提供精確的全文檢索與文本分析功能，是研究德語文學與古典主義不可或缺的數位資源。", link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/schiller?accountid=11513" },
@@ -174,7 +174,7 @@ const allResources = [
     { id: 301, category: "語言學習", title: "FUNDAY英語學院線上平台", desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>【英文】<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>採用CEFR國際標準分級，工作日天天更新時事與商用教材，搭配逐句影音講解與多益擬真測驗，全方位鍛鍊聽讀力。", link: "https://hsc.idm.oclc.org/login?url=https://hunteq.com/sso/funday_taebdc" },
     { id: 302, category: "語言學習", title: "空中英語教室影音典藏 - 空英頻道", desc: "【英文】整合經典英語雜誌教材，提供每日互動教學影音與廣播講解，支援逐句朗讀與文法解析，為校園增進聽說讀寫首選。", link: "https://hsc.idm.oclc.org/login?url=https://tccs5.webenglish.tv/" },
     { id: 303, category: "語言學習", title: "空中英語教室 - 彭蒙惠英語職場頻道", desc: "【英文】收錄35個與職場工作有關的學習課程。", link: "https://hsc.idm.oclc.org/login?url=https://tccs5.webenglish.tv/" },
-    { id: 304, category: "語言學習", title: "LiveABC 英日語 AI 互動學習資料庫", desc: "【英/日】整合優質英日語多媒體教材，結合AI語音辨識技術，提供即時口說修正、情境對話與檢定模擬，全方位打造互動環境。", link: "https://hsc.idm.oclc.org/login?url=https://library.liveabc.com/" },
+    <!--{ id: 304, category: "語言學習", title: "LiveABC 英日語 AI 互動學習資料庫", desc: "【英/日】整合優質英日語多媒體教材，結合AI語音辨識技術，提供即時口說修正、情境對話與檢定模擬，全方位打造互動環境。", link: "https://hsc.idm.oclc.org/login?url=https://library.liveabc.com/" },-->
     { id: 305, category: "語言學習", title: "NHK WORLD-JAPAN (日本國際傳媒)", desc: "【日文】提供各種日語學習相關的教學電視與廣播節目直播。", link: "https://www3.nhk.or.jp/nhkworld/" },
     { id: 306, category: "語言學習", title: "Live & Programs (NHK電視廣播)", desc: "【日文】提供NHK新聞、生活、文化藝術等主題的線上電視與廣播節目直播。", link: "https://www3.nhk.or.jp/nhkworld/en/live/" },
     { id: 307, category: "語言學習", title: "Learn Japanese (NHK日語學習)", desc: "【日文】專為日語學習者設計的教學節目。", link: "https://www3.nhk.or.jp/nhkworld/en/learnjapanese/" },
