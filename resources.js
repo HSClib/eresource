@@ -85,14 +85,6 @@ const allResources = [
         link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/nahp?accountid=11513",
         manual: "https://drive.google.com/file/d/1avMhGFaemPaWW-KGAsp094fmGDTQWlQi/view"
     },
-   <!-- { 
-        id: 27, 
-        category: "電子資料庫", 
-        title: "ProQuest One Applied & Life Science", 
-        desc: "<span class='text-danger fw-bold'>【臺灣學術電子資源永續發展計畫購置】</span>本資料庫涵蓋農業、生物、環境及食品科學，收錄全球權威學術期刊、技術報告與行業評論。透過多元文獻整合，為生命科學研究與產業實務應用提供全面且精確的資訊支援。", 
-        link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/pq1appliedlifesciences?accountid=11513",
-        manual: "https://drive.google.com/file/d/1m-WW7yCh6jw-r6IhKt_h95Cts1_bWW5i/view?usp=sharing"
-    },-->
     { id: 28, category: "電子資料庫", title: "ProQuest Political Science Database", desc: "本資料庫收錄政治學、國際關係及公共政策等核心文獻。匯集數百種全文學術期刊、評論與工作論文，為全球政治趨勢分析、法律研究與社會科學探討提供權威支援。", link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/politicalscience?accountid=11513" },
     { id: 29, category: "電子資料庫", title: "ProQuest Publicly Available Content Database", desc: "本資料庫匯集全球經同行評審的公開取閱（OA）資源，涵蓋學術期刊、預印本及學位論文。協助研究者一站式檢索高品質免費文獻，全面提升學術資訊的可及性。", link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/publiccontent?accountid=11513" },
     { id: 30, category: "電子資料庫", title: "ProQuest Schillers Werke", desc: "本資料庫以權威《國家版》為基礎，完整收錄席勒的戲劇、詩歌及哲學著作。提供精確的全文檢索與文本分析功能，是研究德語文學與古典主義不可或缺的數位資源。", link: "https://hsc.idm.oclc.org/login?url=https://www.proquest.com/schiller?accountid=11513" },
